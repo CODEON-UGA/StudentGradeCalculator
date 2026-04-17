@@ -1,0 +1,31 @@
+#include <stdio.h>
+
+int main() {
+    int marks[5];
+    int i;
+    int sum = 0;
+    float average;
+    char grade;
+
+    printf("Enter 5 student marks:\n");
+
+    for(i = 0; i < 5; i++) {
+        scanf("%d", &marks[i]);
+        sum += marks[i];
+    }
+
+    average = sum / 5.0;
+
+    // Grade calculation 
+    if (average >= 80)
+        grade = 'A';
+    else if (average >= 70)
+        grade = 'B';
+    else if (average >= 60)
+        grade = 'C';
+
+    printf("Average = %.2f\n", average);
+    printf("Grade = %c\n", grade);
+
+    return 0;
+}
