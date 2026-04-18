@@ -3,14 +3,14 @@
 int main() {
     int marks[5];
     int i;
-    int sum = 0;
-    float average;
+    float sum = 0, average;
     char grade;
 
     printf("Enter 5 student marks:\n");
 
     for(i = 0; i < 5; i++) {
-        scanf("%d", &marks[i]);
+printf("marks %d:",i + 1);
+        scanf("%f", &marks[i]);
         sum += marks[i];
     }
 
@@ -23,8 +23,12 @@ int main() {
         grade = 'B';
     else if (average >= 60)
         grade = 'C';
-
-    printf("Average = %.2f\n", average);
+else if(average >=50)
+grade = 'D';
+else 
+grade = 'F';
+printf("\nsum = %.2f\n",sum);
+ printf("Average = %.2f\n", average);
     printf("Grade = %c\n", grade);
 
     return 0;
